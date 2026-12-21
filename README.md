@@ -87,5 +87,4 @@ torch and open_clip are only needed for the CLIP features and are a large downlo
 
 ## Data and credits
 
-Images come from the PhenoCam Network (https://phenocam.nau.edu). Please cite the network if you use them. No images or data files are included in this repo.
-'@ | Set-Content README.md -Encoding ascii
+Images come from the PhenoCam Network (https://phenocam.nau.edu).
