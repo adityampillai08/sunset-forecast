@@ -1,0 +1,57 @@
+# Data directories
+data/raw/
+data/interim/
+data/grib_test/
+data/grib_test_weather/
+data/grib_benchmark/
+data/grib_cache/
+# data/labels/ is tracked (hand ratings)
+
+# Predictions and model outputs
+predictions/
+/models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Claude
+.claude/
+settings.json
+
+# Environment
+.env
+.env*
+
+# Gitignored artifacts from this run
+*.parquet
+*.tar.gz
+*.pem
+*.key
+
+# Scratch
+scratch/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Logs
+*.log
+scripts/archive/
+*.zip
+.pytest_cache/
+data/features/
+
+data/grib_weather_test/
+data/scratch/
